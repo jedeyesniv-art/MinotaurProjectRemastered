@@ -24,6 +24,7 @@ or supported by Llamasoft.
 - portrait games feature unique bezel art inspired by each game
 - support for scores and acheivements
 - two player mode! Play with two ipads onscreen at once
+- use a phone or tablet as the touchscreen, tilt included, and pick games from it
 - works great on Steam Deck
 - support for ultrawide and tate mode
 - separate exes for each game, if you want that
@@ -33,9 +34,9 @@ or supported by Llamasoft.
 Get it from the [Releases](../../releases/latest) page. There are two
 versions:
 
-- **MinotaurProjectRemastered-1.3.zip**: everything, games included. Unzip
+- **MinotaurProjectRemastered-1.4.zip**: everything, games included. Unzip
   and play.
-- **MinotaurProjectRemastered-1.3-BringYourOwnGames.zip**: the
+- **MinotaurProjectRemastered-1.4-BringYourOwnGames.zip**: the
   launcher and ports without the games. Put your own decrypted iPad IPAs
   in the `Games` folder beside the launcher (any file names; each game
   finds its own by app ID).
@@ -64,6 +65,12 @@ the Steam Deck under Proton.
 - Each game's exe in `MPR HLE Port` also runs on its own.
 - **2 Players** (in the launcher's dock): two controllers, two iPads, each
   player's game in their half of the screen.
+- **Phone as touchscreen** (in Settings): a phone or tablet on the same
+  Wi-Fi plays the games by touch. Scan the code beside a game's title: the
+  phone shows the iPad's home screen, a tap starts that game, and **quit
+  game** (tap twice) goes back to it. **turn on tilt** adds the phone's
+  tilt (accept the browser's certificate warning once). Windows asks once
+  to let the launcher on the network: allow private networks.
 - **Steam:** add `MinotaurProjectRemastered.exe` as a non-Steam game. The
   library art is in `Extras\Steam art`, with a note on where each picture
   goes.
